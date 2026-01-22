@@ -1,0 +1,8 @@
+{
+  "name": "Adaptive AI Course Generator",
+  "description": "A high-end educational platform that generates personalized learning paths and adaptive assessments using the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
